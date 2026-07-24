@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Desa Merah Putih Talagakulon",
+  "description": "Microsite Resmi & Portal Digital Koperasi Desa Merah Putih Desa Talagakulon, Kec. Majalengka, Kab. Majalengka, Jawa Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
